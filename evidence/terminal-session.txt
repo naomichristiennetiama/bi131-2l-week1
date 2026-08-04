@@ -1,0 +1,23 @@
+Script started on 2026-08-04 10:53:34+08:00 [TERM="xterm-256color" TTY="/dev/pts/7" COLUMNS="72" LINES="37"]
+[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ [K]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ [7mecho "Student number: YOUR-STUDENT-NUMBER"[27mecho "Student number: YOUR-STUDENT-NUMBER"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P[1@N[C[C[C[C[C[C[C2"0"2"2"1"3"7"2"6"5"
+[?2004lStudent Number: 2022137265
+[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ date
+[?2004lTue Aug  4 10:54:14 PST 2026
+[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ pwd
+[?2004l/home/naomichristienne/bi131-2l-week1
+[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ git --version
+[?2004lgit version 2.53.0
+[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ docker -- vers[K[K[K[K[Kversion
+[?2004lDocker version 29.6.2, build dfc4efb
+[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ [7mls /mnt/c/Users/naomi/OneDrive/Desktop/BIOINFORMATICS/BIOINFO2[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls /mnt/c/Users/naomi/OneDrive/Desktop/BIOINFORMATICS/BIOINFO2
+[?2004l[0m[34;42mbi131-2l-week1[0m  [01;32msequences.fasta.gz[0m
+[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ [7mcp /mnt/c/Users/naomi/OneDrive/Desktop/BIOINFORMATICS/BIOINFO2/sequences.fasta.gz ~/bi131-2l-week1/data/[27m [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccp /mnt/c/Users/naomi/OneDrive/Desktop/BIOINFORMATICS/BIOINFO2/sequences.fasta.gz ~/bi131-2l-week1/data/ [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K/
+[?2004l[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ [7mcd ~/bi131-2l-week1/data[27mcd ~/bi131-2l-week1/data
+[?2004l[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1/data[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1/data[00m$ [7mgunzip sequences.fasta.gz[27mgunzip sequences.fasta.gz
+[?2004lgzip: sequences.fasta already exists; do you wish to overwrite (y or n)? n
+	not overwritten
+[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1/data[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1/data[00m$ [7mls[27mls
+[?2004lsequences.fasta  [0m[01;32msequences.fasta.gz[0m
+[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1/data[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1/data[00m$ [7mcd ~/bi131-2l-week1[27mcd ~/bi131-2l-week1
+[?2004l[?2004h]0;naomichristienne@KSWNaomi: ~/bi131-2l-week1[01;32mnaomichristienne@KSWNaomi[00m:[01;34m~/bi131-2l-week1[00m$ [7mgrep -c "^>" data/sequences.fasta[27mgrep -c "^>" data/sequences.fasta
+[?2004l0
