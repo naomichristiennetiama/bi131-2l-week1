@@ -1,0 +1,2 @@
+>sp|P91409|STX4_CAEEL Putative syntaxin-4 OS=Caenorhabditis elegans OX=6239 GN=syx-4 PE=1 SV=1
+>sp|Q7K755|GLT11_CAEEL Putative polypeptide N-acetylgalactosaminyltransferase 11 OS=Caenorhabditis elegans OX=6239 GN=gly-11 PE=3 SV=2

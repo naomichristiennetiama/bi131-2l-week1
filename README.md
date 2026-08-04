@@ -20,8 +20,8 @@ To reproduce the outputs locally, execute the automation script by running `./sc
 
 ## Outputs
 - `results/sequence_count.txt`: A text file containing the total count of FASTA records (10).
-- `results/sequence_headers.txt`: A text file containing the extracted header lines for all 10 sequences.
-- `results/filtered_headers.txt`: [Complete after the transfer task.]
+- `results/sequence_headers.txt`: A text file containing the extracted FASTA headers.
+- `results/filtered_headers.txt`: A text file containing only headers with the keyword "Putative".
 
 ## Process evidence
 - `evidence/terminal-session.txt`: Records the terminal session commands and outputs for this activity.
